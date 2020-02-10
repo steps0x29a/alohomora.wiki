@@ -21,4 +21,4 @@ alohomora is a distributed cracking utility. A server provides cracking jobs to 
 </p>
 
 # User Guide
- * [User Guide](github.com/steps0x29a/alohomora/wiki/User-Guide)
+ * [User Guide](User-Guide)
