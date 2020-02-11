@@ -90,6 +90,12 @@ This will output the help screen:
     
       --restport <PORT>             Make alohomora's integrated REST server listen on this port
                                     (highly experimental!). Default is 29101
+
+      -f / --force-charset          Force charset, don't scramble and don't clean it up. This is
+                                    useful if a server is restarted with a different offset 
+                                    (scrambling and cleaning mess up the charset's order, so a lot
+                                    of passwords might be lost if they are applied and the server 
+                                    is restarted with a different offset)
     
     CLIENT MODE USAGE
     
