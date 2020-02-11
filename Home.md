@@ -22,3 +22,4 @@ alohomora is a distributed cracking utility. A server provides cracking jobs to 
 
 # User Guide
  * [User Guide](User-Guide)
+ * [Cookbook](Cookbook)
